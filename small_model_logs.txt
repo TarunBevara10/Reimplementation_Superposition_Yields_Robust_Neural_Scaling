@@ -1,0 +1,44 @@
+(venv) PS C:\Users\TARUN\Github\Reimplementation_Superposition_Yields_Robust_Neural_Scaling> python train_small.py --quick_test
+Running quick test...
+Starting parameter sweep: 75 total runs
+Model dimensions: [10, 25, 63]
+Alpha range: [0.00, 2.00]
+Gamma range: [-1.00, 1.00]
+Device: cuda
+m=63, α=1.00, γ=-0.50:  81%|███████████████████████████████████████████████████████████████████████████████████████████████▏                     | 61/75 [1:01:13<13:30, 57.90s/it]C:\Users\TARUN\Github\Reimplementation_Superposition_Yields_Robust_Neural_Scaling\venv\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+m=63, α=2.00, γ=1.00: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [1:13:07<00:00, 58.50s/it]
+
+✓ Sweep complete! Results saved to results\small_models
+(venv) PS C:\Users\TARUN\Github\Reimplementation_Superposition_Yields_Robust_Neural_Scaling> python analyze.py --type small
+
+============================================================
+Generating visualizations for small models...
+============================================================
+
+1. Superposition control (Figure 3b)
+Saved: results\small_models\figures\superposition_control.png
+
+2. Model exponent heatmap (Figure 9b)
+Saved: results\small_models\figures\model_exponent_heatmap.png
+
+3. Norm distributions (Figure 3a)
+No result found for γ=-0.55, α=1.0, m=100
+No result found for γ=0.55, α=1.0, m=100
+
+✓ Analysis complete! Figures saved to: results\small_models\figures
+(venv) PS C:\Users\TARUN\Github\Reimplementation_Superposition_Yields_Robust_Neural_Scaling> python analyze.py --type small
+
+============================================================
+Generating visualizations for small models...
+============================================================
+
+1. Superposition control (Figure 3b)
+Saved: results\small_models\figures\superposition_control.png
+
+2. Model exponent heatmap (Figure 9b)
+Saved: results\small_models\figures\model_exponent_heatmap.png
+
+3. Norm distributions (Figure 3a)
+No result found for γ=-0.56, α=1.0, m=63
+No result found for γ=0.56, α=1.0, m=63
